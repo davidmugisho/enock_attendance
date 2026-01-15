@@ -1,0 +1,183 @@
+.main2 .top2 {
+    width: 100%;
+    height: 36rem;
+    background: url('../../images/bg1.jpg');
+    background-position: center;
+    background-blend-mode: overlay;
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.321);
+    text-align: center !important;
+    align-items: center !important;
+    padding-top: 2%;
+    padding-bottom: 9%;
+
+}
+
+.main2 .top2 .card2 {
+    width: 100%;
+    height: 36rem;
+    background-color: rgba(0, 0, 0, 0.711);
+    padding-top: 2%;
+    padding-bottom: 5%;
+    margin-top: 0;
+    border-radius: 16px;
+    display: inline-flex;
+}
+
+
+.main2 .top2 .card2 .info2 h2{
+    width: 30%;
+    color: black;
+    padding: 10px 15px;
+    background: white;
+    margin-bottom: 0;
+    margin-left: 36%;   
+    font-weight: 600;
+    font-size: 32px;
+
+}
+.main2 .top2 .card2 .info2{
+    width: 100%;
+}
+.main4 .top4 {
+    width: 100%;
+    height: 34rem;
+    background: url('../../images/bg1.jpg');
+    background-position: center;
+    background-blend-mode: overlay;
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.321);
+    text-align: center !important;
+    align-items: center !important;
+    padding-top: 0%;
+    padding-bottom: 9%;
+
+}
+
+.main4 .top4 .card4 {
+    width: 100%;
+    height: 36rem;
+    background-color: rgba(26, 25, 25, 0.711);
+    padding-top: 2%;
+    padding-bottom: 5%;
+    margin-top: 0;
+    display: inline-flex;
+}
+
+
+.main4 .top4 .card4 .info4 h2{
+    width: 30%;
+    color: black;
+    padding: 10px 15px;
+    background: white;
+    margin-bottom: 0;
+    margin-left: 34%;   
+    font-weight: 600;
+    font-size: 32px;
+
+}
+.main4 .top4 .card4 .info4{
+    width: 65%;
+    margin-top: 3%;
+    margin-left: 16%;
+}
+.main3 .top3 {
+    width: 100%;
+    height: 36rem;
+    background: url('../../images/bg1.jpg');
+    background-position: center;
+    background-blend-mode: overlay;
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.382);
+    text-align: center !important;
+    align-items: center !important;
+    padding-top: 2%;
+    padding-bottom: 7%;
+
+}
+
+.main3 .top3 .card3 {
+    width: 100%;
+    height: 34rem;
+    background-color: rgba(0, 0, 0, 0.692);
+    padding-top: 2%;
+    padding-bottom: 5%;
+    margin-top: 0;
+    border-radius: 16px;
+    display: inline-flex;
+}
+
+.main3 .top3 .card3 .info3 h2{
+    width: 30%;
+    color: black;
+    padding: 10px 15px;
+    background: white;
+    margin-top: 20px;
+    margin-left: 34%;   
+    font-weight: 600;
+    font-size: 32px;
+
+}
+.main3 .top3 .card3 .info3{
+    width: 96%;
+    height: 65vh;
+    margin-top: 1%;
+    margin-left: 2%;
+    background: rgb(192, 192, 192);
+    border-radius: 15px;
+}
+.main3 .top3 .card3 .info3 table{
+    width: 90%;
+    background: white;
+    margin-left: 5%;
+    margin-top: 15px;
+
+}
+form{
+    width: 90%;
+    background: rgb(169, 169, 169);
+    margin-left: 2%;
+    padding: 3%;
+    padding-bottom: 2%;
+    margin-top: 0px;
+    border-radius: 10px;
+}
+form input{
+    width: 90%;
+    padding: 11px;
+    margin-bottom: 15px;
+    background: white;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+form select{
+    width: 92%;
+    padding: 11px;
+    margin-bottom: 15px;
+    background: white;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+button {
+    width: 30%;
+    padding: 15px ;
+    background-color: rgba(185, 205, 1, 0.827);
+    text-align: center;
+    border-radius:16px ;
+    box-shadow: 0px 0px 10px 10px rgba(0,0,0,0.2);
+    margin-top: 3%;
+    margin-bottom: 1%;
+    cursor: pointer; 
+}
+button:hover{
+    background-color: rgba(142, 76, 1, 0.878);
+    box-shadow: 0px 0px 10px 10px rgba(0,0,0,0.5);
+}
+
+.search{
+    float: right;
+    width: 25%;
+    height: 15vh;
+    margin-right: 5%;
+    margin-bottom: 2%;
+}

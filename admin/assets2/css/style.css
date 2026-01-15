@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.header{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background-color: #10375C;
+    display: block;
+    overflow: hidden;
+}
+.header .logo{
+    padding: 16px;
+    margin: 16px;
+    float: left;
+}
+.header .logo img{
+    width: 40px;
+}
+.header .left{
+    padding: 16px;
+    margin: 16px;
+    float: left;
+}
+.header .left h1{
+    color: white;
+    font-size: 30px;
+}
+.header .right{
+    padding: 16px;
+    margin: 16px;
+}
+.header .right ul{
+    float: right; 
+}
+.header .right ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    border-radius: 5px;
+    padding: 5px;
+}
+.header .right ul li a:hover{
+    color: rgb(186, 105, 7);
+}
+.header .right ul li{
+    float: left;
+    margin: 16px;
+    list-style: none;
+}
+.subtub{
+    display: none;
+}
+.header .right ul li:hover .subtub{
+    display: block;
+
+}
+.header .right ul li:hover .subtub ul{
+    position: absolute;
+    background-color: #10375C;
+    margin-left: -8px;
+    padding: 8px;
+}
+.header .right ul li:hover .subtub ul li{
+    float: none;
+    padding: 5px;
+    list-style: none;
+    width: auto;
+
+}
+.footer{
+    width: 100%;
+    background-color: #10375C;
+    display: block;
+    overflow: hidden;
+}
+.footer div{
+    color: white;
+    padding: 16px;
+    margin: 16px;
+    text-align: center ! important;
+    align-items: center !important;
+
+}
+.footer span a{
+    text-decoration: none;
+    color: white;
+}
